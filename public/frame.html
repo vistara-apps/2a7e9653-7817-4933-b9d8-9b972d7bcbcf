@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PitchPro - Build Investor-Ready Pitches</title>
+
+  <!-- Farcaster Frame Meta Tags -->
+  <meta property="fc:frame" content="vNext" />
+  <meta property="fc:frame:image" content="https://your-domain.com/frame-image.png" />
+  <meta property="fc:frame:button:1" content="Start Pitch Deck" />
+  <meta property="fc:frame:button:2" content="View Checklist" />
+  <meta property="fc:frame:button:3" content="Check Progress" />
+  <meta property="fc:frame:post_url" content="https://your-domain.com/api/frame" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="PitchPro - Build Investor-Ready Pitches" />
+  <meta property="og:description" content="A Base Mini App that guides founders through pitch deck creation and connects them with investors." />
+  <meta property="og:image" content="https://your-domain.com/og-image.png" />
+  <meta property="og:url" content="https://your-domain.com" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PitchPro - Build Investor-Ready Pitches" />
+  <meta name="twitter:description" content="A Base Mini App that guides founders through pitch deck creation and connects them with investors." />
+  <meta name="twitter:image" content="https://your-domain.com/twitter-image.png" />
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 2rem;
+    }
+
+    .feature {
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .feature h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .feature p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      line-height: 1.4;
+    }
+
+    .cta {
+      font-size: 1.1rem;
+      font-weight: 600;
+      padding: 15px 30px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-block;
+      text-decoration: none;
+      color: white;
+    }
+
+    .cta:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+        margin: 10px;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>PitchPro</h1>
+    <p class="tagline">Build investor-ready pitches, discover curated dealflow.</p>
+
+    <div class="features">
+      <div class="feature">
+        <h3>📋 Pitch Deck Guide</h3>
+        <p>Step-by-step framework for creating compelling pitch decks with pre-filled examples.</p>
+      </div>
+      <div class="feature">
+        <h3>✅ Readiness Checklist</h3>
+        <p>Dynamic checklist to ensure you're fully prepared for investor interactions.</p>
+      </div>
+      <div class="feature">
+        <h3>📊 Progress Tracking</h3>
+        <p>Visual progress indicators and preparedness scores to keep you on track.</p>
+      </div>
+      <div class="feature">
+        <h3>🤝 Investor Matching</h3>
+        <p>Connect with interested investors based on your preparedness score.</p>
+      </div>
+    </div>
+
+    <a href="/" class="cta">
+      🚀 Start Building Your Pitch
+    </a>
+  </div>
+</body>
+</html>
+
